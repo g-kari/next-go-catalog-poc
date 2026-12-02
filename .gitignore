@@ -1,0 +1,5 @@
+/catalog.wasm
+/wasm_exec.js
+/generated/
+/cache/
+/workerd.log
